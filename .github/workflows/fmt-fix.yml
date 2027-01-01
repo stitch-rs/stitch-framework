@@ -37,7 +37,7 @@ jobs:
         run: cargo fmt --all
 
       - name: Commit and Push Fixes
-        uses: stefanzweifel/git-auto-commit-action@v5
+        uses: stefanzweifel/git-auto-commit-action@v7
         with:
           commit_message: "chore: auto-format Rust code and apply clippy remediations"
           commit_user_name: "stitch-bot[bot]"
